@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-label="Most Used Languages: PHP 34.31%, Blade 30.84%, TypeScript 30.62%, CSS 2.64%, JavaScript 1.59%">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3}
+.h{font-size:18px;font-weight:600}.t{font-size:14px}.m{font-size:13px;fill:#9198a1}
+.grow{animation:grow .9s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.grow{animation:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#161b2e"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="ac"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/></linearGradient><clipPath id="s"><rect x="24" y="62" width="352" height="12" rx="6"/></clipPath><clipPath id="b0"><rect x="24" y="114" width="352" height="6" rx="3"/></clipPath><clipPath id="b1"><rect x="24" y="153" width="352" height="6" rx="3"/></clipPath><clipPath id="b2"><rect x="24" y="192" width="352" height="6" rx="3"/></clipPath><clipPath id="b3"><rect x="24" y="231" width="352" height="6" rx="3"/></clipPath><clipPath id="b4"><rect x="24" y="270" width="352" height="6" rx="3"/></clipPath></defs>
+<rect x=".5" y=".5" width="399" height="309" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<rect x="24" y="24" width="4" height="18" rx="2" fill="url(#ac)"/><text x="38" y="39" class="h">Most Used Languages</text>
+<g clip-path="url(#s)"><g class="grow" style="transform-origin:24px 0">
+<rect x="24.000" y="62" width="120.771" height="12" fill="#8892f6"/>
+<rect x="144.771" y="62" width="108.557" height="12" fill="#f7523f"/>
+<rect x="253.328" y="62" width="107.782" height="12" fill="#3b8eea"/>
+<rect x="361.110" y="62" width="9.293" height="12" fill="#b07cf0"/>
+<rect x="370.403" y="62" width="5.597" height="12" fill="#f1e05a"/>
+</g></g>
+<circle cx="29" cy="101" r="5" fill="#8892f6"/><text x="42" y="106" class="t">PHP</text>
+<text x="376" y="106" class="m" text-anchor="end">34.31%</text>
+<g clip-path="url(#b0)"><rect x="24" y="114" width="352" height="6" fill="#262c36"/>
+<rect class="grow" x="24" y="114" width="120.771" height="6" fill="#8892f6" style="transform-origin:24px 0;animation-delay:0.15s"/></g>
+<circle cx="29" cy="140" r="5" fill="#f7523f"/><text x="42" y="145" class="t">Blade</text>
+<text x="376" y="145" class="m" text-anchor="end">30.84%</text>
+<g clip-path="url(#b1)"><rect x="24" y="153" width="352" height="6" fill="#262c36"/>
+<rect class="grow" x="24" y="153" width="108.557" height="6" fill="#f7523f" style="transform-origin:24px 0;animation-delay:0.25s"/></g>
+<circle cx="29" cy="179" r="5" fill="#3b8eea"/><text x="42" y="184" class="t">TypeScript</text>
+<text x="376" y="184" class="m" text-anchor="end">30.62%</text>
+<g clip-path="url(#b2)"><rect x="24" y="192" width="352" height="6" fill="#262c36"/>
+<rect class="grow" x="24" y="192" width="107.782" height="6" fill="#3b8eea" style="transform-origin:24px 0;animation-delay:0.35s"/></g>
+<circle cx="29" cy="218" r="5" fill="#b07cf0"/><text x="42" y="223" class="t">CSS</text>
+<text x="376" y="223" class="m" text-anchor="end">2.64%</text>
+<g clip-path="url(#b3)"><rect x="24" y="231" width="352" height="6" fill="#262c36"/>
+<rect class="grow" x="24" y="231" width="9.293" height="6" fill="#b07cf0" style="transform-origin:24px 0;animation-delay:0.45s"/></g>
+<circle cx="29" cy="257" r="5" fill="#f1e05a"/><text x="42" y="262" class="t">JavaScript</text>
+<text x="376" y="262" class="m" text-anchor="end">1.59%</text>
+<g clip-path="url(#b4)"><rect x="24" y="270" width="352" height="6" fill="#262c36"/>
+<rect class="grow" x="24" y="270" width="5.597" height="6" fill="#f1e05a" style="transform-origin:24px 0;animation-delay:0.55s"/></g>
+</svg>

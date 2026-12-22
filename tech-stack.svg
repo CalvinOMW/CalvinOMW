@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-label="Tech Stack: Laravel, Next.js, React, Tailwind CSS, MySQL, PostgreSQL, Redis, Elasticsearch, Docker">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#e6edf3}
+.h{font-size:18px;font-weight:600}.t{font-size:14px}.m{font-size:13px;fill:#9198a1}
+.grow{animation:grow .9s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.grow{animation:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#161b2e"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="ac"><stop stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
+<rect x=".5" y=".5" width="399" height="309" rx="12" fill="url(#bg)" stroke="#30363d"/>
+<rect x="24" y="24" width="4" height="18" rx="2" fill="url(#ac)"/><text x="38" y="39" class="h">Tech Stack</text>
+<text x="24" y="76" class="m">Frameworks</text>
+<rect x="24.5" y="85.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="40" cy="98.5" r="4.5" fill="#ff2d20"/><text x="54" y="103.5" class="t">Laravel</text>
+<rect x="204.5" y="85.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="220" cy="98.5" r="4.5" fill="#ffffff"/><text x="234" y="103.5" class="t">Next.js</text>
+<rect x="24.5" y="118.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="40" cy="131.5" r="4.5" fill="#61dafb"/><text x="54" y="136.5" class="t">React</text>
+<rect x="204.5" y="118.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="220" cy="131.5" r="4.5" fill="#06b6d4"/><text x="234" y="136.5" class="t">Tailwind CSS</text>
+<text x="24" y="168" class="m">Databases &amp; Search</text>
+<rect x="24.5" y="177.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="40" cy="190.5" r="4.5" fill="#4479a1"/><text x="54" y="195.5" class="t">MySQL</text>
+<rect x="204.5" y="177.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="220" cy="190.5" r="4.5" fill="#4169e1"/><text x="234" y="195.5" class="t">PostgreSQL</text>
+<rect x="24.5" y="210.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="40" cy="223.5" r="4.5" fill="#ff4438"/><text x="54" y="228.5" class="t">Redis</text>
+<rect x="204.5" y="210.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="220" cy="223.5" r="4.5" fill="#00bfb3"/><text x="234" y="228.5" class="t">Elasticsearch</text>
+<text x="24" y="260" class="m">DevOps</text>
+<rect x="24.5" y="269.5" width="171" height="26" rx="7" fill="#1c2230" stroke="#30363d"/><circle cx="40" cy="282.5" r="4.5" fill="#2496ed"/><text x="54" y="287.5" class="t">Docker</text>
+</svg>
